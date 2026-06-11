@@ -1,0 +1,29 @@
+ {
+  "project_info": {
+    "project_number": "722925220257",
+    "project_id": "testefireb-ebb1e",
+    "storage_bucket": "testefireb-ebb1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:722925220257:android:0a6f0e813785f8210c5be0",
+        "android_client_info": {
+          "package_name": "com.example.tfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDILHxI1wPWXim8UXmMeBP83zjRka2vV0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
